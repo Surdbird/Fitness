@@ -1,4 +1,13 @@
 {
-  "updated": "2026-11-28T15:19:21.860443+08:00",
-  "events": []
+  "updated": "2026-11-29T03:49:15.170988+08:00",
+  "events": [
+    {
+      "summary": "Hot: Vinyasa",
+      "teacher": "Serene Khor",
+      "type": "yoga",
+      "start": "2026-11-29T09:15:00+08:00",
+      "end": "2026-11-29T10:15:00+08:00",
+      "location": "Asia Square Tower 1"
+    }
+  ]
 }
