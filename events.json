@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T11:35:40.754124+08:00",
+  "updated": "2026-12-10T04:25:53.002493+08:00",
   "events": [
     {
       "summary": "Healing: Yin Yoga",
@@ -15,6 +15,22 @@
       "type": "yoga",
       "start": "2026-12-11T11:45:00+08:00",
       "end": "2026-12-11T12:30:00+08:00",
+      "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Grounding: Yin-Yang",
+      "teacher": "Wen Wen Chen",
+      "type": "yoga",
+      "start": "2026-12-13T09:00:00+08:00",
+      "end": "2026-12-13T10:00:00+08:00",
+      "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Dynamic: Vinyasa",
+      "teacher": "Niru Muthukrishnan",
+      "type": "yoga",
+      "start": "2026-12-14T12:15:00+08:00",
+      "end": "2026-12-14T13:15:00+08:00",
       "location": "Asia Square Tower 1"
     }
   ]
