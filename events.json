@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-17T07:54:29.684244+08:00",
+  "updated": "2026-12-17T13:27:12.022923+08:00",
   "events": [
-    {
-      "summary": "Grounding: Hatha",
-      "teacher": "Hee Boon Tan",
-      "type": "yoga",
-      "start": "2026-12-17T10:30:00+08:00",
-      "end": "2026-12-17T11:30:00+08:00",
-      "location": "Asia Square Tower 1"
-    },
     {
       "summary": "Dynamic: Vinyasa",
       "teacher": "Niru Muthukrishnan",
       "type": "yoga",
       "start": "2026-12-18T11:45:00+08:00",
       "end": "2026-12-18T12:30:00+08:00",
+      "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Hot: Vinyasa",
+      "teacher": "Serene Khor",
+      "type": "yoga",
+      "start": "2026-12-20T09:15:00+08:00",
+      "end": "2026-12-20T10:15:00+08:00",
       "location": "Asia Square Tower 1"
     }
   ]
