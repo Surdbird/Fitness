@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T21:26:53.243399+08:00",
+  "updated": "2026-12-26T06:39:46.844948+08:00",
   "events": [
     {
       "summary": "Hot: Detox Flow",
@@ -26,20 +26,20 @@
       "location": "Asia Square Tower 1"
     },
     {
-      "summary": "Arun Rana",
-      "teacher": "",
-      "type": "run",
-      "start": "2026-12-29T12:15:00+08:00",
-      "end": "2026-12-29T13:15:00+08:00",
-      "location": ""
-    },
-    {
       "summary": "Healing: Yin Yoga",
       "teacher": "Arun Rana",
       "type": "yoga",
       "start": "2026-12-29T12:15:00+08:00",
       "end": "2026-12-29T13:15:00+08:00",
       "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Arun Rana",
+      "teacher": "",
+      "type": "run",
+      "start": "2026-12-29T12:15:00+08:00",
+      "end": "2026-12-29T13:15:00+08:00",
+      "location": ""
     },
     {
       "summary": "Grounding: Hatha",
