@@ -1,4 +1,61 @@
 {
-  "updated": "2026-12-25T06:39:19.100006+08:00",
-  "events": []
+  "updated": "2026-12-25T13:30:15.551875+08:00",
+  "events": [
+    {
+      "summary": "Hot: Detox Flow",
+      "teacher": "Niru Muthukrishnan",
+      "type": "yoga",
+      "start": "2026-12-28T17:00:00+08:00",
+      "end": "2026-12-28T18:00:00+08:00",
+      "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Arun Rana",
+      "teacher": "",
+      "type": "run",
+      "start": "2026-12-29T09:45:00+08:00",
+      "end": "2026-12-29T10:45:00+08:00",
+      "location": ""
+    },
+    {
+      "summary": "Healing: Yoga Therapy",
+      "teacher": "Arun Rana",
+      "type": "yoga",
+      "start": "2026-12-29T09:45:00+08:00",
+      "end": "2026-12-29T10:45:00+08:00",
+      "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Arun Rana",
+      "teacher": "",
+      "type": "run",
+      "start": "2026-12-29T12:15:00+08:00",
+      "end": "2026-12-29T13:15:00+08:00",
+      "location": ""
+    },
+    {
+      "summary": "Healing: Yin Yoga",
+      "teacher": "Arun Rana",
+      "type": "yoga",
+      "start": "2026-12-29T12:15:00+08:00",
+      "end": "2026-12-29T13:15:00+08:00",
+      "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Grounding: Hatha",
+      "teacher": "Inder S.",
+      "type": "yoga",
+      "start": "2026-12-30T11:00:00+08:00",
+      "end": "2026-12-30T12:00:00+08:00",
+      "location": "Asia Square Tower 1"
+    },
+    {
+      "summary": "Dynamic: Core",
+      "teacher": "Cora Lee",
+      "type": "yoga",
+      "start": "2026-12-30T12:30:00+08:00",
+      "end": "2026-12-30T13:30:00+08:00",
+      "location": "Asia Square Tower 1"
+    }
+  ]
 }
